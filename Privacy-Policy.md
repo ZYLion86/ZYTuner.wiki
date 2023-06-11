@@ -138,7 +138,6 @@
 </div>
 </div>
 
-<!---
 ***
 ### Use SDK:
 <div>
@@ -150,6 +149,5 @@ Personal info collection：Device Info（IMEI/MAC/IDFA/OpenUDID/GUID/IP Address/
 <br>
 Umeng Privacy Policy：https://www.umeng.com/page/policy
 </div>
---->
 
 
